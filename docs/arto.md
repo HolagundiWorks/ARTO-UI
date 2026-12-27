@@ -9,7 +9,7 @@ of the panel holds the company, the signed-in user with Lock, the latest status 
 | Company | Dashboard, Projects, Tenders, Transmittals, Company profile, Clients, Contractors |
 | Project | Project dashboard; **Setup**: Project details, Project zoning, Building and levels; **Quantities**: Scope of work, Level specifications, Measured elements, Room finishes, Drawing takeoff; **Estimating**: Quantity mapper, Estimates, Tenders and bids, Agreement schedule; **Execution**: From site, RA bills, Additional work, Transmittals |
 | Reference | PWD rates (Materials, Work items, Notes, Labour, Hire charges), Market rates, Mapped items, Resource library; **Catalogues**: Branded materials, Branded works; **Regulations**: Zoning, IS standards |
-| Administration | Users and the company's own data |
+| Administration | Database, Users and sign-in, Network sharing, New company, Back up company, Restore company |
 | Help | Quick start (F1), User manual, Keyboard shortcuts, more topics, Support and about |
 
 Project items stay disabled until a project is open. F6 moves focus into the workspace. Pages keep one level-one title

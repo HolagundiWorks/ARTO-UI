@@ -9,7 +9,7 @@ The same program and shell as [ARTO](arto.md), started as the contractor's editi
 | Project | As ARTO, with **Schedule** and **Materials needed** under Execution |
 | Stores | Purchase orders, Stock, Suppliers, Items and warehouses |
 | Rates | **My rate lists**, PWD rates, Market rates, Mapped items, Resource library, IS standards |
-| Administration | Users and the company's own data |
+| Administration | Database, Users and sign-in, Network sharing, New company, Back up company, Restore company |
 | Help | COBIT guide (F1), more topics, Support and about |
 
 The logo, product name and releases are COBIT's. Data is kept in `%LOCALAPPDATA%\ESTI-Builder`.
