@@ -1,7 +1,6 @@
 # ARTO (phone)
 
-Android, Material 3 in Carbon colours, upright. Described from the branch `phone-light-design-2026-12-25`, which is not
-merged.
+Android, Material 3 in Carbon colours, upright. Described from ARTO-Mobile `main`.
 
 The side panel, opened from the top bar, lists Home, Projects, Tasks, Schedule, Calculator, Notes and Tools.
 
