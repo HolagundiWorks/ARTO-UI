@@ -10,6 +10,7 @@ or on several screen sizes.
 | COBIT (Windows) | Contractors | [ARTO-Desktop](https://github.com/HolagundiWorks/ARTO-Desktop), released from [COBIT-Desktop](https://github.com/HolagundiWorks/COBIT-Desktop) | [cobit.md](docs/cobit.md) |
 | ARTO Draft | 2D drafting | [ARTO-Draft](https://github.com/HolagundiWorks/ARTO-Draft) | [arto-draft.md](docs/arto-draft.md) |
 | ARTO Sheets | Sheets and title blocks | [ARTO-Sheets](https://github.com/HolagundiWorks/ARTO-Sheets) | [arto-sheets.md](docs/arto-sheets.md) |
+| ARTO Model | 3D modelling, in development | [ARTO-Model](https://github.com/HolagundiWorks/ARTO-Model) | [arto-model.md](docs/arto-model.md) |
 | ARTO (phone) | Architects on site and on the move | [ARTO-Mobile](https://github.com/HolagundiWorks/ARTO-Mobile) | [arto-mobile.md](docs/arto-mobile.md) |
 | COBIT (phone) | Contractors' estimates and bills | [COBIT-Mobile](https://github.com/HolagundiWorks/COBIT-Mobile) | [cobit-mobile.md](docs/cobit-mobile.md) |
 
