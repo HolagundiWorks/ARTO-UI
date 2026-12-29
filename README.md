@@ -16,6 +16,8 @@ or on several screen sizes.
 
 Read [shared.md](docs/shared.md) first: the rules, the window shell and where the apps differ today.
 
+Developed by Holagundi Works · [office@hcworks.in](mailto:office@hcworks.in) · Made in Hosapete 🇮🇳
+
 ## Licence
 
 Apache 2.0; see [LICENSE](LICENSE).
